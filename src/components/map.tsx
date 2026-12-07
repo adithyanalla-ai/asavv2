@@ -44,6 +44,5 @@ export const TradeMap = () => (
       <g className="map-routes">{arcs.map(([a, b, g], i) => <path key={i} d={arc(nodes[a], nodes[b])} pathLength={1} data-group={g} style={{ ['--i' as string]: i }} />)}</g>
       <g className="map-nodes">{nodes.map(([x, y], i) => <g key={i} transform={`translate(${x} ${y})`}><circle r="9" className="ring" /><circle r="3.2" /></g>)}</g>
     </svg>
-    <figcaption>Illustrative only. The lines and markers do not represent specific countries, locations or shipping routes.</figcaption>
   </figure>
 );

@@ -16,7 +16,7 @@ export function Img({ name, alt, sizes = '100vw', className, eager, tag = true }
       sizes={sizes} alt={alt} width={prod ? 800 : 1920} height={prod ? 600 : 1200}
       loading={eager ? 'eager' : 'lazy'} decoding="async" fetchPriority={eager ? 'high' : undefined} />
   );
-  return tag && !prod ? <>{img}<span className="illus">Illustrative image</span></> : img;
+  return img;
 }
 
 export const Button = ({ href, children, kind = 'primary', magnetic, ...rest }: { href: string; children: React.ReactNode; kind?: 'primary' | 'ghost' | 'light' | 'line'; magnetic?: boolean } & React.AnchorHTMLAttributes<HTMLAnchorElement>) => (
@@ -44,7 +44,7 @@ export function ProductCard({ p, division, headingLevel = 3 }: { p: Product; div
     <article className="pcard" data-product data-id={p.id} data-division={p.division} data-sub={p.sub}
       data-search={`${p.name} ${p.sub} ${p.summary} ${division?.title ?? ''}`.toLowerCase()}>
       <div className="pcard-media">
-        <Img name={p.image} alt={`Illustrative image: ${p.name}`} sizes="(max-width: 700px) 92vw, 300px" tag={false} />
+        <Img name={p.image} alt={`${p.name}`} sizes="(max-width: 700px) 92vw, 300px" tag={false} />
         {p.sample && <span className="sample">Sample listing</span>}
       </div>
       <p className="pcard-sub">{p.sub}</p>
