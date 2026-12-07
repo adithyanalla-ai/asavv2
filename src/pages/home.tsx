@@ -41,7 +41,7 @@ export function home(ctx: Ctx): PageDef {
     <>
       <section className="hero" aria-labelledby="hero-title" data-hero>
         <div className="hero-media">
-          <img src="/media/port-1920.webp" srcSet="/media/port-640.webp 640w, /media/port-1200.webp 1200w, /media/port-1920.webp 1920w" sizes="100vw" alt="Illustrative image of a container vessel and cranes at a port in early light" fetchPriority="high" />
+          <img src="/media/port-1920.webp" srcSet="/media/port-640.webp 640w, /media/port-1200.webp 1200w, /media/port-1920.webp 1920w" sizes="100vw" alt="a container vessel and cranes at a port in early light" fetchPriority="high" />
           <video muted loop playsInline preload="none" data-video="hero" data-hero-video aria-hidden="true" tabIndex={-1}></video>
         </div>
         <div className="wrap hero-copy">
@@ -59,7 +59,7 @@ export function home(ctx: Ctx): PageDef {
 
       <section className="section intro" id="who">
         <div className="wrap intro-grid">
-          <figure className="intro-figure" data-reveal="mask"><div data-parallax="0.06"><Img name="warehouse" alt="Illustrative image of a warehouse aisle with palletised goods on racking" sizes="(max-width: 900px) 100vw, 55vw" /></div></figure>
+          <figure className="intro-figure" data-reveal="mask"><div data-parallax="0.06"><Img name="warehouse" alt="a warehouse aisle with palletised goods on racking" sizes="(max-width: 900px) 100vw, 55vw" /></div></figure>
           <div className="intro-copy" data-stagger>
             <Label n="01">Who we are</Label>
             <h2>One Trading Partner.<br />Multiple Possibilities.</h2>
@@ -89,7 +89,6 @@ export function home(ctx: Ctx): PageDef {
               </li>
             ))}
           </ul>
-          <p className="illus-note">Division visuals are illustrative images, not company facilities or stock.</p>
         </div>
       </section>
 
@@ -121,7 +120,7 @@ export function home(ctx: Ctx): PageDef {
           </div>
           <ul className="hs-track" data-track tabIndex={0} aria-label="Industries">
             {industries.map((x, i) => (
-              <li key={x.name}><figure><Img name={x.image} alt={`Illustrative image representing ${x.name}`} sizes="(max-width: 800px) 80vw, 460px" tag={false} /></figure><span className="mono">0{i + 1}</span><h3>{x.name}</h3><p>{x.text}</p></li>
+              <li key={x.name}><figure><Img name={x.image} alt={`${x.name}`} sizes="(max-width: 800px) 80vw, 460px" tag={false} /></figure><span className="mono">0{i + 1}</span><h3>{x.name}</h3><p>{x.text}</p></li>
             ))}
           </ul>
         </div>
@@ -141,7 +140,7 @@ export function home(ctx: Ctx): PageDef {
             <h2 id="why-title">More Than Products.<br />A Business Relationship.</h2>
             <ul className="values">{values.map(([t, d]) => <li key={t} data-reveal><h3>{t}</h3><p>{d}</p></li>)}</ul>
           </div>
-          <figure className="why-figure" data-reveal="mask"><Img name="meeting" alt="Illustrative image of a requirements meeting table with drawings and product samples inside a warehouse" sizes="(max-width: 900px) 100vw, 45vw" /></figure>
+          <figure className="why-figure" data-reveal="mask"><Img name="meeting" alt="a requirements meeting table with drawings and product samples inside a warehouse" sizes="(max-width: 900px) 100vw, 45vw" /></figure>
         </div>
       </section>
 

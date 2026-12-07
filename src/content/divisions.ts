@@ -15,7 +15,7 @@ export interface Division {
 export const divisions: Division[] = [
   {
     slug: 'hardware-building-materials', code: '01', title: 'Hardware & Building Materials', short: 'Hardware', image: 'hardware', layout: 'ledger',
-    alt: 'Illustrative image of steel pipes, reinforcement bar, masonry blocks, bagged material, spanners and fasteners',
+    alt: 'steel pipes, reinforcement bar, masonry blocks, bagged material, spanners and fasteners',
     summary: 'Construction materials, tools, fasteners and fittings for building and maintenance work.',
     hover: 'From reinforcement and pipe to a single grade of fastener, listed and quoted against your schedule.',
     headline: 'The materials a site runs on.',
@@ -52,7 +52,7 @@ export const divisions: Division[] = [
   },
   {
     slug: 'electrical-electronics', code: '02', title: 'Electrical & Electronics', short: 'Electrical', image: 'electrical', layout: 'specimen',
-    alt: 'Illustrative image of circuit breakers on a rail with cable drums, coiled conductors, lamps and a switch plate',
+    alt: 'circuit breakers on a rail with cable drums, coiled conductors, lamps and a switch plate',
     summary: 'Cables, lighting, switchgear, accessories and electronic products.',
     hover: 'Matched by rating, size and standard, so what arrives fits the installation.',
     headline: 'Specified to the ampere.',
@@ -89,7 +89,7 @@ export const divisions: Division[] = [
   },
   {
     slug: 'safety-equipment', code: '03', title: 'Safety Equipment', short: 'Safety', image: 'safety', layout: 'columns',
-    alt: 'Illustrative image of safety helmets, boots, gloves, goggles, ear defenders and folded high-visibility clothing',
+    alt: 'safety helmets, boots, gloves, goggles, ear defenders and folded high-visibility clothing',
     summary: 'Personal protective equipment and workplace safety supplies.',
     hover: 'Head to foot protection, sized and listed for the whole crew.',
     headline: 'Protection, issued properly.',
@@ -126,7 +126,7 @@ export const divisions: Division[] = [
   },
   {
     slug: 'household-furniture', code: '04', title: 'Household & Furniture', short: 'Furniture', image: 'household', layout: 'gallery',
-    alt: 'Illustrative image of a styled living space with a sofa, accent chair, side table, floor lamp and plant',
+    alt: 'a styled living space with a sofa, accent chair, side table, floor lamp and plant',
     summary: 'Residential and commercial furniture, office furnishings and household essentials.',
     hover: 'Furnish one room or an entire floor with a consistent finish.',
     headline: 'Rooms, furnished with intent.',
@@ -163,7 +163,7 @@ export const divisions: Division[] = [
   },
   {
     slug: 'fmcg-food-products', code: '05', title: 'FMCG & Food Products', short: 'FMCG', image: 'fmcg', layout: 'aisle',
-    alt: 'Illustrative image of distribution shelving with packaged goods, bottles, cans, sacks and cartons',
+    alt: 'distribution shelving with packaged goods, bottles, cans, sacks and cartons',
     summary: 'Packaged food, beverages, grocery and fast-moving consumer goods.',
     hover: 'Shelf life, labelling and pack format confirmed before anything moves.',
     headline: 'Stock that keeps moving.',
@@ -199,7 +199,7 @@ export const divisions: Division[] = [
   },
   {
     slug: 'machinery-industrial-equipment', code: '06', title: 'Machinery & Industrial Equipment', short: 'Machinery', image: 'machinery', layout: 'engineering',
-    alt: 'Illustrative image of an electric motor, machine enclosure, conveyor, process tank and pipework in a plant hall',
+    alt: 'an electric motor, machine enclosure, conveyor, process tank and pipework in a plant hall',
     summary: 'Industrial machinery, commercial equipment, components and accessories.',
     hover: 'Duty, power supply and spare-part support considered before price.',
     headline: 'Equipment that earns its floor space.',
@@ -236,7 +236,7 @@ export const divisions: Division[] = [
   },
   {
     slug: 'imports-exports', code: '07', title: 'Imports & Exports', short: 'Imports & Exports', image: 'exports', layout: 'voyage',
-    alt: 'Illustrative image of stacked freight containers, delivery trucks and a gantry crane at a terminal',
+    alt: 'stacked freight containers, delivery trucks and a gantry crane at a terminal',
     summary: 'International sourcing, procurement coordination and distribution.',
     hover: 'One point of coordination from supplier conversation to shipment documents.',
     headline: 'Between supplier and destination.',

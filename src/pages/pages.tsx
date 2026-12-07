@@ -13,7 +13,7 @@ export function about(ctx: Ctx): PageDef {
     title: 'About Us', description: `How ${brand.fullName} works as a trading partner: understanding requirements, coordinating procurement and building lasting commercial relationships.`, crumbs, image: 'warehouse',
     body: (
       <>
-        <PageHead crumbs={crumbs} label="About us" title={<>A single conversation for many requirements.</>} lead={`${brand.fullName} is a diversified general trading, sourcing, procurement, import and export company.`} image="warehouse" alt="Illustrative image of a warehouse aisle" />
+        <PageHead crumbs={crumbs} label="About us" title={<>A single conversation for many requirements.</>} lead={`${brand.fullName} is a diversified general trading, sourcing, procurement, import and export company.`} image="warehouse" alt="a warehouse aisle" />
         <section className="section"><div className="wrap dintro-grid" data-stagger><h2>What we do</h2><div>
           <p className="lead">Businesses often buy unrelated things from many suppliers, each with its own paperwork and follow-up. We bring those requirements into one place.</p>
           <p className="lead">We listen to what is needed, identify suitable products, coordinate quotations and see the order through supply, across hardware, electrical, safety, furniture, consumer goods and machinery.</p>
@@ -22,7 +22,7 @@ export function about(ctx: Ctx): PageDef {
           <ul className="principles">{[['Be specific', 'Confirm specifications and terms in writing before an order proceeds.'], ['Be candid', 'Say early when something cannot be supplied or a detail cannot be verified.'], ['Stay in contact', 'Keep one thread of communication from enquiry to delivery.']].map(([t, d]) => <li key={t} data-reveal><h3>{t}</h3><p>{d}</p></li>)}</ul>
         </div></section>
         <section className="section why"><div className="wrap why-grid"><div><h2>What you can expect</h2><ul className="values">{values.map(([t, d]) => <li key={t}><h3>{t}</h3><p>{d}</p></li>)}</ul><div className="actions"><Button href="/request-a-quote">Discuss Your Requirements</Button></div></div>
-          <figure className="why-figure" data-reveal="mask"><Img name="meeting" alt="Illustrative image of a meeting table with drawings and samples" sizes="(max-width: 900px) 100vw, 45vw" /></figure></div></section>
+          <figure className="why-figure" data-reveal="mask"><Img name="meeting" alt="a meeting table with drawings and samples" sizes="(max-width: 900px) 100vw, 45vw" /></figure></div></section>
       </>
     ),
   };
@@ -93,7 +93,7 @@ export function industriesPage(ctx: Ctx): PageDef {
     body: (
       <>
         <PageHead crumbs={crumbs} label="Industries" title="Supporting Business Across Industries." lead="Different sectors buy differently. These are the proposed markets we are organised to serve." />
-        <section className="section"><div className="wrap"><ul className="ind-grid">{industries.map((x, i) => <li key={x.name} data-reveal><figure><Img name={x.image} alt={`Illustrative image representing ${x.name}`} sizes="(max-width: 800px) 100vw, 50vw" /></figure><span className="mono">0{i + 1}</span><h2>{x.name}</h2><p>{x.text}</p><a className="more" href={`/request-a-quote?industry=${encodeURIComponent(x.name)}`}><span>Discuss a requirement</span></a></li>)}</ul></div></section>
+        <section className="section"><div className="wrap"><ul className="ind-grid">{industries.map((x, i) => <li key={x.name} data-reveal><figure><Img name={x.image} alt={`${x.name}`} sizes="(max-width: 800px) 100vw, 50vw" /></figure><span className="mono">0{i + 1}</span><h2>{x.name}</h2><p>{x.text}</p><a className="more" href={`/request-a-quote?industry=${encodeURIComponent(x.name)}`}><span>Discuss a requirement</span></a></li>)}</ul></div></section>
       </>
     ),
   };
@@ -112,7 +112,7 @@ export function sourcing(ctx: Ctx): PageDef {
     schema: [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }],
     body: (
       <>
-        <PageHead crumbs={crumbs} label="Global trade" title={<>Beyond Borders.<br />Built Around Business.</>} lead="International sourcing and procurement, coordinated around the requirement rather than the route." image="port" alt="Illustrative image of a container port" />
+        <PageHead crumbs={crumbs} label="Global trade" title={<>Beyond Borders.<br />Built Around Business.</>} lead="International sourcing and procurement, coordinated around the requirement rather than the route." image="port" alt="a container port" />
         <section className="section dark global"><div className="wrap"><TradeMap /><ul className="caps">{capabilities.map(([t, d], i) => <li key={t} data-route={i} tabIndex={0}><h2>{t}</h2><p>{d}</p></li>)}</ul></div></section>
         <section className="section process"><div className="wrap"><div className="head"><h2>From Requirement to Reality.</h2></div><Process /></div></section>
         <section className="section faqs"><div className="wrap faq-grid"><h2>Sourcing questions</h2><Faq items={faqs} /></div></section>
