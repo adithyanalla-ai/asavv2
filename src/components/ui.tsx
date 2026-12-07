@@ -45,7 +45,6 @@ export function ProductCard({ p, division, headingLevel = 3 }: { p: Product; div
       data-search={`${p.name} ${p.sub} ${p.summary} ${division?.title ?? ''}`.toLowerCase()}>
       <div className="pcard-media">
         <Img name={p.image} alt={`${p.name}`} sizes="(max-width: 700px) 92vw, 300px" tag={false} />
-        {p.sample && <span className="sample">Sample listing</span>}
       </div>
       <p className="pcard-sub">{p.sub}</p>
       <H className="pcard-name">{p.name}</H>

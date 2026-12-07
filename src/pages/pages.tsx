@@ -76,7 +76,6 @@ export function catalogue(ctx: Ctx): PageDef {
           </aside>
           <div>
             <p className="count" role="status" data-count>{ctx.products.length} products</p>
-            {ctx.products.some((p) => p.sample) && <p className="notice">Listings marked “Sample” demonstrate the catalogue and do not confirm availability.</p>}
             <div className="grid">{ctx.products.map((p) => <ProductCard key={p.id} p={p} headingLevel={2} division={ctx.divisions.find((d) => d.slug === p.division)} />)}</div>
             <div className="empty" data-empty hidden><h2>No matching products</h2><p>We may still be able to source it. Send us the specification.</p><div className="actions"><Button href="/request-a-quote">Send a requirement</Button><button type="button" className="btn btn-line" data-reset><span>Clear filters</span></button></div></div>
           </div>
